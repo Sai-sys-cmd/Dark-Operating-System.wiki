@@ -45,7 +45,7 @@ I’m a high school student aiming for computer or software engineering at a top
 
 ## 🧠 How You Can Help
 
-Wanna contribute? Check out the _CONTRIBUTING.md_ file in code for how to get started. Good first issues will be marked!
+Wanna contribute? Check out the _[CODE_OF_CONDUCT.md](https://github.com/Sai-sys-cmd/Dark-Operating-System/blob/main/CODE_OF_CONDUCT.md)_ file in code for how to get started. Good first issues will be marked!
 
 ---
 

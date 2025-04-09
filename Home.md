@@ -45,7 +45,7 @@ I’m a high school student aiming for computer or software engineering at a top
 
 ## 🧠 How You Can Help
 
-Wanna contribute? Check out the [Contributing page](./CONTRIBUTING.md) for how to get started. Good first issues will be marked!
+Wanna contribute? Check out the [Contributing page](CONTRIBUTING.md) for how to get started. Good first issues will be marked!
 
 ---
 
